@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home - PKBargain</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: linear-gradient(120deg, #f7f7fa 60%, #e3eafc 100%); margin: 0; }
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #4a90e2;
+            color: #fff;
+            padding: 18px 40px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 8px rgba(74,144,226,0.12);
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 1.7rem;
+            font-weight: bold;
+        }
+        .logo span.brand {
+            margin-left: 8px;
+            letter-spacing: 1px;
+        }
+        nav {
+            display: flex;
+            gap: 18px;
+        }
+        .nav-link {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.08rem;
+            position: relative;
+            padding: 4px 0;
+            transition: color 0.3s;
+        }
+        .nav-link:hover {
+            color: #ffd700;
+        }
+        .nav-link::after {
+            content: '';
+            display: block;
+            width: 0;
+            height: 2px;
+            background: #ffd700;
+            transition: width .3s;
+            position: absolute;
+            left: 0;
+            bottom: -4px;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        @media (max-width: 600px) {
+            .navbar { flex-direction: column; padding: 18px 10px; }
+            nav { flex-direction: column; gap: 10px; }
+            .logo { font-size: 1.2rem; }
+        }
+        .container { max-width: 700px; margin: 40px auto; background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.07); padding: 30px; animation: fadeIn 1.2s; }
+        h1 { margin-top: 0; }
+        .section { margin-bottom: 30px; }
+        footer { text-align: center; color: #888; padding: 20px 0; background: #f0f4f8; margin-top: 40px; }
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .fade-in { animation: fadeIn 1.2s; }
+        @keyframes slideUp {
+            from { transform: translateY(40px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        .slide-up { animation: slideUp 1s; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <span>🛒</span>
+                <span class="brand">PKBargain</span>
+            </div>
+            <nav>
+                <a href="/" class="nav-link">Home</a>
+                <a href="/about/" class="nav-link">About Us</a>
+                <a href="/privacy/" class="nav-link">Privacy Policy</a>
+                <a href="/blogs/" class="nav-link">Blogs</a>
+            </nav>
+        </div>
+    </header>
+    <div class="container fade-in">
+        <div class="section slide-up">
+            <h2>Welcome!</h2>
+            <p>This is the Home page of PKBargain, your destination for great deals and offers.</p>
+        </div>
+        <div class="section fade-in">
+            <h3>Latest Bargains</h3>
+            <ul>
+                <li>50% off on electronics</li>
+                <li>Buy 1 Get 1 Free on selected items</li>
+                <li>Exclusive online discounts</li>
+            </ul>
+        </div>
+    </div>
+    <footer>
+        &copy; 2025 PKBargain. All rights reserved.
+    </footer>
+</body>
+</html>
